@@ -1,0 +1,1986 @@
+{
+  "entities": [
+    {
+      "id": "albert_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "ulm",
+      "type": "Place"
+    },
+    {
+      "id": "germany",
+      "type": "Place"
+    },
+    {
+      "id": "general_theory_of_relativity",
+      "type": "Concept"
+    },
+    {
+      "id": "cosmological_constant",
+      "type": "Concept"
+    },
+    {
+      "id": "spontaneous_emission",
+      "type": "Concept"
+    },
+    {
+      "id": "stimulated_emission",
+      "type": "Concept"
+    },
+    {
+      "id": "bose_einstein_statistics",
+      "type": "Concept"
+    },
+    {
+      "id": "satyendra_nath_bose",
+      "type": "Person"
+    },
+    {
+      "id": "unified_field_theory",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "hermann_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "pauline_koch",
+      "type": "Person"
+    },
+    {
+      "id": "jakob",
+      "type": "Person"
+    },
+    {
+      "id": "ludwigsvorstadt_isarvorstadt",
+      "type": "Place"
+    },
+    {
+      "id": "elektrotechnische_fabrik_j_einstein_cie",
+      "type": "Organization"
+    },
+    {
+      "id": "st_peter_catholic_elementary_school",
+      "type": "Place"
+    },
+    {
+      "id": "luitpold_gymnasium",
+      "type": "Place"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "max_talmud",
+      "type": "Person"
+    },
+    {
+      "id": "kant",
+      "type": "Person"
+    },
+    {
+      "id": "argovian_cantonal_school",
+      "type": "Organization"
+    },
+    {
+      "id": "eth_zurich",
+      "type": "Organization"
+    },
+    {
+      "id": "jost_winteler",
+      "type": "Person"
+    },
+    {
+      "id": "marie",
+      "type": "Person"
+    },
+    {
+      "id": "paul",
+      "type": "Person"
+    },
+    {
+      "id": "aarau",
+      "type": "Place"
+    },
+    {
+      "id": "switzerland",
+      "type": "Place"
+    },
+    {
+      "id": "maja",
+      "type": "Person"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "marcel_grossmann",
+      "type": "Person"
+    },
+    {
+      "id": "marie_winteler",
+      "type": "Person"
+    },
+    {
+      "id": "mileva_mari",
+      "type": "Person"
+    },
+    {
+      "id": "lieserl",
+      "type": "Person"
+    },
+    {
+      "id": "olsberg_switzerland",
+      "type": "Place"
+    },
+    {
+      "id": "novi_sad",
+      "type": "Place"
+    },
+    {
+      "id": "polytechnic_school",
+      "type": "Organization"
+    },
+    {
+      "name": "Albert Einstein",
+      "type": "Person"
+    },
+    {
+      "name": "Mileva Marić",
+      "type": "Person"
+    },
+    {
+      "name": "Hans Albert",
+      "type": "Person"
+    },
+    {
+      "name": "Eduard",
+      "type": "Person"
+    },
+    {
+      "name": "Elsa Löwenthal",
+      "type": "Person"
+    },
+    {
+      "name": "Betty Neumann",
+      "type": "Person"
+    },
+    {
+      "name": "Margarete Lebach",
+      "type": "Person"
+    },
+    {
+      "name": "Estella Katzenellenbogen",
+      "type": "Person"
+    },
+    {
+      "name": "Toni Mendel",
+      "type": "Person"
+    },
+    {
+      "name": "Ethel Michanowski",
+      "type": "Person"
+    },
+    {
+      "name": "Marie Winteler",
+      "type": "Person"
+    },
+    {
+      "name": "Hans Mühsam",
+      "type": "Person"
+    },
+    {
+      "name": "Hebrew University of Jerusalem",
+      "type": "Organization"
+    },
+    {
+      "name": "Lieserl",
+      "type": "Person"
+    },
+    {
+      "name": "Bern",
+      "type": "Place"
+    },
+    {
+      "name": "Zurich",
+      "type": "Place"
+    },
+    {
+      "name": "Berlin",
+      "type": "Place"
+    },
+    {
+      "name": "United States",
+      "type": "Place"
+    },
+    {
+      "id": "albert_einstein",
+      "name": "Albert Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "loewenthal",
+      "name": "Löwenthal",
+      "type": "Person"
+    },
+    {
+      "id": "margarita_konenkova",
+      "name": "Margarita Konenkova",
+      "type": "Person"
+    },
+    {
+      "id": "sergei_konenkov",
+      "name": "Sergei Konenkov",
+      "type": "Person"
+    },
+    {
+      "id": "institute_for_advanced_study_at_princeton",
+      "name": "Institute for Advanced Study at Princeton",
+      "type": "Organization"
+    },
+    {
+      "id": "eduard_einstein",
+      "name": "Eduard Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "burgholzli",
+      "name": "Burgholzli",
+      "type": "Place"
+    },
+    {
+      "id": "swiss_patent_office",
+      "name": "Swiss Patent Office",
+      "type": "Organization"
+    },
+    {
+      "id": "marcel_grossmann",
+      "name": "Marcel Grossmann",
+      "type": "Person"
+    },
+    {
+      "id": "federal_polytechnic_school",
+      "name": "Federal polytechnic school",
+      "type": "Organization"
+    },
+    {
+      "id": "special_theory_of_relativity",
+      "name": "Special theory of relativity",
+      "type": "Concept"
+    },
+    {
+      "type": "Person",
+      "name": "Albert Einstein"
+    },
+    {
+      "type": "Organization",
+      "name": "University of Bern"
+    },
+    {
+      "type": "Organization",
+      "name": "University of Zurich"
+    },
+    {
+      "type": "Organization",
+      "name": "University of Prague"
+    },
+    {
+      "type": "Organization",
+      "name": "ETH Zurich"
+    },
+    {
+      "type": "Organization",
+      "name": "Prussian Academy of Sciences"
+    },
+    {
+      "type": "Organization",
+      "name": "Humboldt University of Berlin"
+    },
+    {
+      "type": "Person",
+      "name": "Alfred Kleiner"
+    },
+    {
+      "type": "Person",
+      "name": "Marcel Grossman"
+    },
+    {
+      "type": "Person",
+      "name": "Max Planck"
+    },
+    {
+      "type": "Person",
+      "name": "Walther Nernst"
+    },
+    {
+      "type": "Person",
+      "name": "Elsa Löwenthal"
+    },
+    {
+      "type": "Event",
+      "name": "Solvay Conference on Physics"
+    },
+    {
+      "type": "Concept",
+      "name": "Austro-Hungarian Empire"
+    },
+    {
+      "type": "Concept",
+      "name": "Dahlem"
+    },
+    {
+      "id": "einstein",
+      "type": "person"
+    },
+    {
+      "id": "planck",
+      "type": "person"
+    },
+    {
+      "id": "nernst",
+      "type": "person"
+    },
+    {
+      "id": "s_n_bose",
+      "type": "person"
+    },
+    {
+      "id": "german_physical_society",
+      "type": "organization"
+    },
+    {
+      "id": "royal_society",
+      "type": "organization"
+    },
+    {
+      "id": "nobel_prize_in_physics_1921",
+      "type": "event"
+    },
+    {
+      "id": "copley_medal",
+      "type": "event"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "eddington",
+      "type": "Person"
+    },
+    {
+      "id": "equivalence_principle",
+      "type": "Concept"
+    },
+    {
+      "id": "gravitational_deflection_of_light",
+      "type": "Concept"
+    },
+    {
+      "id": "riemann_curvature_tensor",
+      "type": "Concept"
+    },
+    {
+      "id": "precession_of_perihelion_mercury",
+      "type": "Concept"
+    },
+    {
+      "id": "1919_solar_eclipse",
+      "type": "Event"
+    },
+    {
+      "id": "the_times",
+      "type": "Organization"
+    },
+    {
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "john francis hylan",
+      "name": "John Francis Hylan",
+      "type": "Person"
+    },
+    {
+      "id": "viscount haldane",
+      "name": "Viscount Haldane",
+      "type": "Person"
+    },
+    {
+      "id": "emperor yoshihito",
+      "name": "Emperor Yoshihito",
+      "type": "Person"
+    },
+    {
+      "id": "new york city",
+      "name": "New York City",
+      "type": "Place"
+    },
+    {
+      "id": "columbia university",
+      "name": "Columbia University",
+      "type": "Organization"
+    },
+    {
+      "id": "princeton university",
+      "name": "Princeton University",
+      "type": "Organization"
+    },
+    {
+      "id": "washington",
+      "name": "Washington",
+      "type": "Place"
+    },
+    {
+      "id": "white house",
+      "name": "White House",
+      "type": "Place"
+    },
+    {
+      "id": "national academy of sciences",
+      "name": "National Academy of Sciences",
+      "type": "Organization"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "type": "Place"
+    },
+    {
+      "id": "kings college",
+      "name": "King's College",
+      "type": "Organization"
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "type": "Place"
+    },
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "type": "Place"
+    },
+    {
+      "id": "sri lanka",
+      "name": "Sri Lanka",
+      "type": "Place"
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "type": "Place"
+    },
+    {
+      "id": "india",
+      "name": "India",
+      "type": "Place"
+    },
+    {
+      "id": "my first impression of the usa",
+      "name": "My First Impression of the U.S.A.",
+      "type": "Work"
+    },
+    "einstein",
+    "oskar_halecki",
+    "giuseppe_motta",
+    "eric_drummond",
+    "gonzague_de_reynold",
+    "hendrik_lorentz",
+    "marie_curie",
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "chaplin",
+      "type": "Person"
+    },
+    {
+      "id": "adolf_hitler",
+      "type": "Person"
+    },
+    {
+      "id": "germany",
+      "type": "Place"
+    },
+    {
+      "id": "united_states",
+      "type": "Place"
+    },
+    {
+      "id": "california_institute_of_technology",
+      "type": "Organization"
+    },
+    {
+      "id": "berlin",
+      "type": "Place"
+    },
+    {
+      "id": "german_reichstag",
+      "type": "Organization"
+    },
+    {
+      "id": "enabling_act",
+      "type": "Concept"
+    },
+    {
+      "id": "hitler_youth",
+      "type": "Organization"
+    },
+    {
+      "id": "einstein",
+      "name": "Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "institute_for_advanced_study",
+      "name": "Institute for Advanced Study",
+      "type": "Organization"
+    },
+    {
+      "id": "locker_lampson",
+      "name": "Locker-Lampson",
+      "type": "Person"
+    },
+    {
+      "id": "british_parliament",
+      "name": "British Parliament",
+      "type": "Organization"
+    },
+    {
+      "id": "albert_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "institute_for_advanced_study",
+      "type": "Organization"
+    },
+    {
+      "id": "john_von_neumann",
+      "type": "Person"
+    },
+    {
+      "id": "kurt_godel",
+      "type": "Person"
+    },
+    {
+      "id": "hermann_weyl",
+      "type": "Person"
+    },
+    {
+      "id": "bruria_kaufman",
+      "type": "Person"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "naacp",
+      "type": "Organization"
+    },
+    {
+      "id": "du_bois",
+      "type": "Person"
+    },
+    {
+      "id": "lincoln_university",
+      "type": "Organization"
+    },
+    {
+      "id": "langston_hughes",
+      "type": "Person"
+    },
+    {
+      "id": "thurgood_marshall",
+      "type": "Person"
+    },
+    {
+      "id": "marian_anderson",
+      "type": "Person"
+    },
+    {
+      "id": "nassau_inn",
+      "type": "Place"
+    },
+    {
+      "id": "main_street",
+      "type": "Place"
+    },
+    {
+      "id": "isaacson",
+      "type": "Person"
+    },
+    {
+      "id": "princeton",
+      "type": "Place"
+    },
+    "einstein",
+    "hebrew_university_of_jerusalem",
+    "chaim_weizmann",
+    "world_zionist_organization",
+    "david_ben_gurion",
+    "ezriel_carlebach",
+    "abba_eban",
+    "israel",
+    {
+      "id": "einstein"
+    },
+    {
+      "id": "yitzhak_navon"
+    },
+    {
+      "id": "ben_gurion"
+    },
+    {
+      "id": "hebrew_university"
+    },
+    {
+      "id": "first_humanist_society"
+    },
+    {
+      "id": "einstein",
+      "name": "Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "rationalist_association",
+      "name": "Rationalist Association",
+      "type": "Organization"
+    },
+    {
+      "id": "new_york_society_for_ethical_culture",
+      "name": "New York Society for Ethical Culture",
+      "type": "Organization"
+    },
+    {
+      "id": "ethical_culture",
+      "name": "Ethical Culture",
+      "type": "Concept"
+    },
+    "albert_einstein",
+    "mozart",
+    "aarau",
+    "alfred_einstein",
+    "koehl_catalog",
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "california_institute_of_technology",
+      "type": "Organization"
+    },
+    {
+      "id": "zoellner_quartet",
+      "type": "Organization"
+    },
+    {
+      "id": "einstein",
+      "name": "Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "hebrew_university_of_jerusalem",
+      "name": "Hebrew University of Jerusalem",
+      "type": "Place"
+    },
+    {
+      "id": "bose_einstein_statistics",
+      "name": "Bose–Einstein statistics",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein_refrigerator",
+      "name": "Einstein refrigerator",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "annalen_der_physik",
+      "type": "Organization"
+    },
+    {
+      "id": "annus_mirabilis_papers",
+      "type": "Work"
+    },
+    {
+      "id": "zur_elektrodynamik_bewegter_koerper",
+      "type": "Work"
+    },
+    {
+      "id": "brownian_motion",
+      "type": "Concept"
+    },
+    {
+      "id": "photoelectric_effect",
+      "type": "Concept"
+    },
+    {
+      "id": "special_theory_of_relativity",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "minkowski",
+      "type": "Person"
+    },
+    {
+      "id": "general_relativity",
+      "type": "Concept"
+    },
+    {
+      "id": "spacetime",
+      "type": "Concept"
+    },
+    {
+      "id": "equivalence_principle",
+      "type": "Concept"
+    },
+    {
+      "id": "gravitational_time_dilation",
+      "type": "Concept"
+    },
+    {
+      "id": "gravitational_redshift",
+      "type": "Concept"
+    },
+    {
+      "id": "gravitational_lensing",
+      "type": "Concept"
+    },
+    {
+      "id": "gravitational_waves",
+      "type": "Concept"
+    },
+    {
+      "id": "black_holes",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein",
+      "type": "person"
+    },
+    {
+      "id": "ligo",
+      "type": "organization"
+    },
+    {
+      "id": "psr_b1913_16",
+      "type": "place"
+    },
+    {
+      "id": "gravitational_waves",
+      "type": "concept"
+    },
+    {
+      "id": "general_relativity",
+      "type": "concept"
+    },
+    {
+      "id": "newtonian_gravitation",
+      "type": "concept"
+    },
+    {
+      "id": "entwurf_theory",
+      "type": "concept"
+    },
+    {
+      "id": "hole_argument",
+      "type": "concept"
+    },
+    "einstein",
+    "cosmological_constant",
+    "static_universe",
+    "einstein_static_universe_paper",
+    "emergence_of_modern_theoretical_cosmology",
+    "friedmann_einstein_universe",
+    "einstein_de_sitter_universe",
+    "hubble",
+    "recession_of_galaxies",
+    "discovery_of_recession_of_galaxies_1929",
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "steady_state_model_of_expanding_universe",
+      "type": "Concept"
+    },
+    {
+      "id": "energy_momentum_pseudotensor",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein_rosen_bridges",
+      "type": "Concept"
+    },
+    {
+      "id": "hoyle",
+      "type": "Person"
+    },
+    {
+      "id": "bondi",
+      "type": "Person"
+    },
+    {
+      "id": "gold",
+      "type": "Person"
+    },
+    {
+      "id": "erwin_schroedinger",
+      "type": "Person"
+    },
+    {
+      "id": "einstein",
+      "name": "Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "cartan",
+      "name": "Cartan",
+      "type": "Person"
+    },
+    {
+      "id": "einstein_cartan_theory",
+      "name": "Einstein–Cartan theory",
+      "type": "Work"
+    },
+    {
+      "id": "general_relativity",
+      "name": "General relativity",
+      "type": "Work"
+    },
+    {
+      "id": "spacetime",
+      "name": "Spacetime",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "de_broglie",
+      "type": "Person"
+    },
+    {
+      "id": "bohr",
+      "type": "Person"
+    },
+    {
+      "id": "sommerfeld",
+      "type": "Person"
+    },
+    {
+      "id": "schroedinger",
+      "type": "Person"
+    },
+    {
+      "id": "stimulated_emission",
+      "type": "Concept"
+    },
+    {
+      "id": "quantum_mechanics",
+      "type": "Concept"
+    },
+    {
+      "id": "matter_waves",
+      "type": "Concept"
+    },
+    {
+      "id": "zero_point_energy",
+      "type": "Concept"
+    },
+    {
+      "id": "albert_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "niels_bohr",
+      "type": "Person"
+    },
+    {
+      "id": "einstein_podolsky_rosen_paper",
+      "type": "Work"
+    },
+    {
+      "id": "epr_paradox",
+      "type": "Concept"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "podolsky",
+      "type": "Person"
+    },
+    {
+      "id": "rosen",
+      "type": "Person"
+    },
+    {
+      "id": "john_stewart_bell",
+      "type": "Person"
+    },
+    {
+      "id": "quantum_entanglement",
+      "type": "Concept"
+    },
+    {
+      "id": "epr_criterion_of_reality",
+      "type": "Concept"
+    },
+    {
+      "id": "bell_inequality",
+      "type": "Concept"
+    },
+    {
+      "id": "albert_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "wander_johannes_de_haas",
+      "type": "Person"
+    },
+    {
+      "id": "geertruida_de_haas_lorentz",
+      "type": "Person"
+    },
+    {
+      "id": "leo_szilard",
+      "type": "Person"
+    },
+    {
+      "id": "elsa_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "margot_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "ilse_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "ampere_museum_lyon_france",
+      "type": "Place"
+    },
+    {
+      "id": "hebrew_university_of_jerusalem",
+      "type": "Place"
+    },
+    {
+      "id": "einstein_de_haas_experiment",
+      "type": "Work"
+    },
+    {
+      "id": "einstein_refrigerator",
+      "type": "Work"
+    },
+    {
+      "id": "electromagnetic_pump",
+      "type": "Work"
+    },
+    {
+      "id": "sound_reproduction_device",
+      "type": "Work"
+    },
+    {
+      "id": "einstein",
+      "type": "Person"
+    },
+    {
+      "id": "newton",
+      "type": "Person"
+    },
+    {
+      "id": "paul_dirac",
+      "type": "Person"
+    },
+    {
+      "id": "niels_bohr",
+      "type": "Person"
+    },
+    {
+      "id": "werner_heisenberg",
+      "type": "Person"
+    },
+    {
+      "id": "landau",
+      "type": "Person"
+    },
+    {
+      "id": "john_g_simmons",
+      "type": "Person"
+    },
+    {
+      "id": "eugene_wigner",
+      "type": "Person"
+    },
+    {
+      "id": "john_von_neumann",
+      "type": "Person"
+    },
+    {
+      "id": "international_union_of_pure_and_applied_physics",
+      "type": "Organization"
+    },
+    {
+      "id": "the_scientific_100",
+      "type": "Concept"
+    },
+    {
+      "id": "world_war_ii",
+      "type": "Event"
+    },
+    {
+      "id": "albert_einstein",
+      "type": "Person"
+    },
+    {
+      "id": "time_magazine",
+      "type": "Organization"
+    },
+    {
+      "id": "frederic_golden",
+      "type": "Person"
+    },
+    {
+      "id": "the_new_york_times",
+      "type": "Organization"
+    },
+    {
+      "id": "monthly_review",
+      "type": "Organization"
+    },
+    {
+      "id": "einsteinium",
+      "type": "Concept"
+    },
+    {
+      "id": "to_editors_of_the_new_york_times_1948",
+      "type": "Work"
+    },
+    {
+      "id": "why_socialism_1949",
+      "type": "Work"
+    },
+    {
+      "id": "why_socialism_reprise_2009",
+      "type": "Work"
+    },
+    {
+      "id": "foreword_gandhi_1960",
+      "type": "Work"
+    },
+    {
+      "id": "albert_einstein",
+      "name": "Albert Einstein",
+      "type": "Person"
+    },
+    {
+      "id": "project_gutenberg",
+      "name": "Project Gutenberg",
+      "type": "Organization"
+    },
+    {
+      "id": "internet_archive",
+      "name": "Internet Archive",
+      "type": "Organization"
+    },
+    {
+      "id": "librivox",
+      "name": "LibriVox",
+      "type": "Organization"
+    },
+    {
+      "id": "nobelprize_org",
+      "name": "Nobelprize.org",
+      "type": "Organization"
+    },
+    {
+      "id": "shapell_manuscript_foundation",
+      "name": "Shapell Manuscript Foundation",
+      "type": "Organization"
+    },
+    {
+      "id": "fbi_records",
+      "name": "FBI Records",
+      "type": "Organization"
+    },
+    {
+      "id": "hebrew_university_of_jerusalem",
+      "name": "The Hebrew University of Jerusalem",
+      "type": "Place"
+    },
+    {
+      "id": "princeton_university",
+      "name": "Princeton University",
+      "type": "Place"
+    },
+    {
+      "id": "vassar_college",
+      "name": "Vassar College",
+      "type": "Place"
+    },
+    {
+      "id": "zbw",
+      "name": "ZBW",
+      "type": "Organization"
+    },
+    {
+      "id": "ias",
+      "name": "IAS",
+      "type": "Organization"
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "albert_einstein",
+      "relationship": "BORN_IN",
+      "target_id": "kingdom_of_wurttemberg"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "STUDIED_AT",
+      "target_id": "swiss_federal_polytechnic_school_zurich"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "WORKED_AT",
+      "target_id": "swiss_patent_office_bern"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "WORKED_AT",
+      "target_id": "prussian_academy_of_sciences"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "WORKED_AT",
+      "target_id": "humboldt_university_berlin"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "WORKED_AT",
+      "target_id": "kaiser_wilhelm_institute_physics"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target_id": "photoelectric_effect"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "DEVELOPED",
+      "target_id": "mass_energy_equivalence_formula"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "RELATED_TO",
+      "target_id": "annus_mirabilis"
+    },
+    {
+      "source_id": "albert_einstein",
+      "relationship": "RELATED_TO",
+      "target_id": "manhattan_project"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "ulm",
+      "type": "BORN_IN"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "general_theory_of_relativity",
+      "type": "DEVELOPED"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "cosmological_constant",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "spontaneous_emission",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "stimulated_emission",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "satyendra_nath_bose",
+      "type": "RELATED_TO"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "bose_einstein_statistics",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "subject": "albert_einstein",
+      "object": "unified_field_theory",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "hermann_einstein"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "pauline_koch"
+    },
+    {
+      "source": "hermann_einstein",
+      "relationship": "FOUNDED",
+      "target": "elektrotechnische_fabrik_j_einstein_cie"
+    },
+    {
+      "source": "jakob",
+      "relationship": "FOUNDED",
+      "target": "elektrotechnische_fabrik_j_einstein_cie"
+    },
+    {
+      "source": "einstein",
+      "relationship": "STUDIED_AT",
+      "target": "st_peter_catholic_elementary_school"
+    },
+    {
+      "source": "einstein",
+      "relationship": "STUDIED_AT",
+      "target": "luitpold_gymnasium"
+    },
+    {
+      "source": "einstein",
+      "target": "kant",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "max_talmud",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "argovian_cantonal_school",
+      "type": "STUDIED_AT"
+    },
+    {
+      "source": "einstein",
+      "target": "marie",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "maja",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "maja",
+      "target": "paul",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "marcel_grossmann",
+      "relationship_type": "RELATED_TO"
+    },
+    {
+      "source": "marie_winteler",
+      "target": "olsberg_switzerland",
+      "relationship_type": "WORKED_AT"
+    },
+    {
+      "source": "mileva_mari",
+      "target": "polytechnic_school",
+      "relationship_type": "STUDIED_AT"
+    },
+    {
+      "source": "einstein",
+      "target": "mileva_mari",
+      "relationship_type": "RELATED_TO"
+    },
+    {
+      "source": "lieserl",
+      "target": "novi_sad",
+      "relationship_type": "BORN_IN"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "Mileva Marić",
+      "relationship_type": "RELATED_TO",
+      "description": "Ex-spouse (divorced on 14 February 1919)"
+    },
+    {
+      "subject": "Hans Albert",
+      "object": "Bern",
+      "relationship_type": "BORN_IN",
+      "description": "Born in Bern, Switzerland"
+    },
+    {
+      "subject": "Eduard",
+      "object": "Zurich",
+      "relationship_type": "BORN_IN",
+      "description": "Born in Zurich, Switzerland"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "Nobel Prize",
+      "relationship_type": "CONTRIBUTED_TO",
+      "description": "Won the Nobel Prize in Physics (1921)"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "margarita_konenkova",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "federal_polytechnic_school",
+      "relationship": "STUDIED_AT"
+    },
+    {
+      "source": "margarita_konenkova",
+      "target": "sergei_konenkov",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "special_theory_of_relativity",
+      "relationship": "DEVELOPED"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "University of Bern",
+      "relationship_type": "WORKED_AT"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "University of Zurich",
+      "relationship_type": "WORKED_AT"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "University of Prague",
+      "relationship_type": "WORKED_AT"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "ETH Zurich",
+      "relationship_type": "WORKED_AT"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "Humboldt University of Berlin",
+      "relationship_type": "WORKED_AT"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "Prussian Academy of Sciences",
+      "relationship_type": "RELATED_TO"
+    },
+    {
+      "subject": "Albert Einstein",
+      "object": "Solvay Conference on Physics",
+      "relationship_type": "ATTENDED"
+    },
+    {
+      "subject": "einstein",
+      "predicate": "awarded",
+      "object": "nobel_prize_in_physics_1921"
+    },
+    {
+      "subject": "einstein",
+      "predicate": "elected_to",
+      "object": "german_physical_society"
+    },
+    {
+      "subject": "einstein",
+      "predicate": "elected_to",
+      "object": "royal_society"
+    },
+    {
+      "subject": "einstein",
+      "predicate": "awarded",
+      "object": "copley_medal"
+    },
+    {
+      "source": "einstein",
+      "relationship": "DEVELOPED",
+      "target": "equivalence_principle"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "gravitational_deflection_of_light"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "riemann_curvature_tensor"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "precession_of_perihelion_mercury"
+    },
+    {
+      "source": "eddington",
+      "relationship": "WORKED_AT",
+      "target": "1919_solar_eclipse"
+    },
+    {
+      "source": "the_times",
+      "relationship": "RELATED_TO",
+      "target": "1919_solar_eclipse"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "my first impression of the usa"
+    },
+    {
+      "subject": "einstein",
+      "object": "international_committee_on_intellectual_cooperation_of_league_of_nations",
+      "relationship": "WORKED_AT"
+    },
+    {
+      "source": "oskar_halecki",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "eric_drummond"
+    },
+    {
+      "source": "giuseppe_motta",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "eric_drummond"
+    },
+    {
+      "source": "oskar_halecki",
+      "relationship": "RELATED_TO",
+      "target": "gonzague_de_reynold"
+    },
+    {
+      "source": "giuseppe_motta",
+      "relationship": "RELATED_TO",
+      "target": "gonzague_de_reynold"
+    },
+    {
+      "source": "hendrik_lorentz",
+      "relationship": "RELATED_TO",
+      "target": "einstein"
+    },
+    {
+      "source": "marie_curie",
+      "relationship": "RELATED_TO",
+      "target": "einstein"
+    },
+    {
+      "type": "WORKED_AT",
+      "subject": "einstein",
+      "object": "california_institute_of_technology"
+    },
+    {
+      "type": "RELATED_TO",
+      "subject": "adolf_hitler",
+      "object": "germany"
+    },
+    {
+      "type": "CONTRIBUTED_TO",
+      "subject": "german_reichstag",
+      "object": "enabling_act"
+    },
+    {
+      "source": "william_beveridge",
+      "relationship": "FOUNDED",
+      "target": "academic_assistance_council"
+    },
+    {
+      "source": "einstein",
+      "relationship": "WORKED_AT",
+      "target": "institute_for_advanced_study"
+    },
+    {
+      "source": "locker_lampson",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "british_parliament"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "institute_for_advanced_study",
+      "relationship": "WORKED_AT"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "john_von_neumann",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "kurt_godel",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "hermann_weyl",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "bruria_kaufman",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "naacp",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "du_bois",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "marian_anderson",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "isaacson",
+      "target": "einstein",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "hebrew_university_of_jerusalem",
+      "relationship": "FOUNDED"
+    },
+    {
+      "source": "einstein",
+      "target": "hebrew_university_of_jerusalem",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein",
+      "relationship": "FOUNDED",
+      "target": "hebrew_university"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "hebrew_university"
+    },
+    {
+      "source": "yitzhak_navon",
+      "relationship": "RELATED_TO",
+      "target": "ben_gurion"
+    },
+    {
+      "source": "einstein",
+      "relationship": "WORKED_AT",
+      "target": "first_humanist_society"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "rationalist_association"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "ethical_culture"
+    },
+    {
+      "source": "albert_einstein",
+      "relationship": "RELATED_TO",
+      "target": "mozart"
+    },
+    {
+      "source": "albert_einstein",
+      "relationship": "STUDIED_AT",
+      "target": "aarau"
+    },
+    {
+      "source": "alfred_einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "koehl_catalog"
+    },
+    {
+      "subject": "einstein",
+      "object": "california_institute_of_technology",
+      "type": "WORKED_AT"
+    },
+    {
+      "subject": "einstein",
+      "object": "zoellner_quartet",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "bose_einstein_statistics"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "einstein_refrigerator"
+    },
+    {
+      "source": "einstein",
+      "relation": "CONTRIBUTED_TO",
+      "target": "annus_mirabilis_papers"
+    },
+    {
+      "source": "einstein",
+      "relation": "CONTRIBUTED_TO",
+      "target": "zur_elektrodynamik_bewegter_koerper"
+    },
+    {
+      "source": "annus_mirabilis_papers",
+      "relation": "RELATED_TO",
+      "target": "brownian_motion"
+    },
+    {
+      "source": "annus_mirabilis_papers",
+      "relation": "RELATED_TO",
+      "target": "photoelectric_effect"
+    },
+    {
+      "source": "zur_elektrodynamik_bewegter_koerper",
+      "relation": "RELATED_TO",
+      "target": "special_theory_of_relativity"
+    },
+    {
+      "from": "einstein",
+      "to": "general_relativity",
+      "relationship": "developed"
+    },
+    {
+      "from": "einstein",
+      "to": "gravitational_time_dilation",
+      "relationship": "contributed_to"
+    },
+    {
+      "from": "einstein",
+      "to": "gravitational_redshift",
+      "relationship": "contributed_to"
+    },
+    {
+      "from": "einstein",
+      "to": "gravitational_lensing",
+      "relationship": "contributed_to"
+    },
+    {
+      "from": "einstein",
+      "to": "gravitational_waves",
+      "relationship": "contributed_to"
+    },
+    {
+      "from": "general_relativity",
+      "to": "black_holes",
+      "relationship": "related_to"
+    },
+    {
+      "from": "einstein",
+      "to": "minkowski",
+      "relationship": "related_to"
+    },
+    {
+      "source": "einstein",
+      "target": "gravitational_waves",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "entwurf_theory",
+      "relationship": "DEVELOPED"
+    },
+    {
+      "source": "ligo",
+      "target": "gravitational_waves",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "hole_argument",
+      "target": "entwurf_theory",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "general_relativity",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "cosmological_constant",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "static_universe",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein_static_universe_paper",
+      "target": "emergence_of_modern_theoretical_cosmology",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "friedmann_einstein_universe",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "einstein_de_sitter_universe",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "hubble",
+      "target": "recession_of_galaxies",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "discovery_of_recession_of_galaxies_1929",
+      "target": "recession_of_galaxies",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "steady_state_model_of_expanding_universe",
+      "type": "DEVELOPED"
+    },
+    {
+      "source": "einstein",
+      "target": "energy_momentum_pseudotensor",
+      "type": "DEVELOPED"
+    },
+    {
+      "source": "einstein",
+      "target": "einstein_rosen_bridges",
+      "type": "DEVELOPED"
+    },
+    {
+      "source_id": "einstein",
+      "relationship_type": "DEVELOPED",
+      "target_id": "einstein_cartan_theory"
+    },
+    {
+      "source_id": "cartan",
+      "relationship_type": "DEVELOPED",
+      "target_id": "einstein_cartan_theory"
+    },
+    {
+      "source_id": "einstein_cartan_theory",
+      "relationship_type": "RELATED_TO",
+      "target_id": "general_relativity"
+    },
+    {
+      "source": "einstein",
+      "target": "light_quanta",
+      "relationship": "DEVELOPED"
+    },
+    {
+      "source": "gilbert_n_lewis",
+      "target": "photons",
+      "relationship": "DEVELOPED"
+    },
+    {
+      "source": "robert_millikan",
+      "target": "photoelectric_effect",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "light_quanta",
+      "target": "photons",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "stimulated_emission"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "de_broglie"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "matter_waves"
+    },
+    {
+      "source": "einstein",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "quantum_mechanics"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "bohr"
+    },
+    {
+      "source": "einstein",
+      "relationship": "RELATED_TO",
+      "target": "sommerfeld"
+    },
+    {
+      "source": "matter_waves",
+      "relationship": "RELATED_TO",
+      "target": "schroedinger"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "niels_bohr",
+      "relationship_type": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "einstein_podolsky_rosen_paper",
+      "relationship_type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "boris_podolsky",
+      "target": "einstein_podolsky_rosen_paper",
+      "relationship_type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "nathan_rosen",
+      "target": "einstein_podolsky_rosen_paper",
+      "relationship_type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "einstein_podolsky_rosen_paper",
+      "target": "epr_paradox",
+      "relationship_type": "RELATED_TO"
+    },
+    {
+      "source": "epr_criterion_of_reality",
+      "relationship": "RELATED_TO",
+      "target": "einstein"
+    },
+    {
+      "source": "epr_criterion_of_reality",
+      "relationship": "RELATED_TO",
+      "target": "podolsky"
+    },
+    {
+      "source": "epr_criterion_of_reality",
+      "relationship": "RELATED_TO",
+      "target": "rosen"
+    },
+    {
+      "source": "john_stewart_bell",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "quantum_entanglement"
+    },
+    {
+      "source": "john_stewart_bell",
+      "relationship": "CONTRIBUTED_TO",
+      "target": "bell_inequality"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "einstein_de_haas_experiment",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "wander_johannes_de_haas",
+      "target": "einstein_de_haas_experiment",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "einstein_refrigerator",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "leo_szilard",
+      "target": "einstein_refrigerator",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "electromagnetic_pump",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "sound_reproduction_device",
+      "type": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "elsa_einstein",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "margot_einstein",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "ilse_einstein",
+      "type": "RELATED_TO"
+    },
+    {
+      "source": "einstein",
+      "target": "john_von_neumann",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "frederic_golden",
+      "target": "time_magazine",
+      "relationship": "WORKED_AT"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "einsteinium",
+      "relationship": "RELATED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "to_editors_of_the_new_york_times_1948",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "why_socialism_1949",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "why_socialism_reprise_2009",
+      "relationship": "CONTRIBUTED_TO"
+    },
+    {
+      "source": "albert_einstein",
+      "target": "foreword_gandhi_1960",
+      "relationship": "CONTRIBUTED_TO"
+    }
+  ]
+}
